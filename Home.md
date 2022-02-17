@@ -1,12 +1,22 @@
-# Welcome to the Epex wiki - our new company!
+# **Epex - your solution!**
 
 # ** ABOUT US! **
 
 **Managers:**
 
- **=>** Thales de Oliveira Lacerda R.A: 22.120.056-1
-* * * 
- **=>** Hugo Linhares Oliveira R.A: 
- **=>** Gustavo Marques Lima R.A:
+   => **Thales de Oliveira Lacerda** R.A: 22.120.056-1
 
+        *  Back-end developer (Java, Python);
+        *  Native from Brazil || Advanced English.
 
+   => **Hugo Linhares Oliveira** R.A: 22.120.046-2
+
+        * Front-end developer (React Js, Angular JS);
+        * Native from Brazil || Intermediary English.
+
+   => **Gustavo Marques Lima** R.A: 22.120.005-8
+
+        * Full-stack developer (Node Js, React Native, React JS);
+        * Native from Brazil || Advanced English || Fluent Spanish.
+
+**Our Purpose:**
