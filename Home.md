@@ -1,4 +1,4 @@
-# **Epex - your solution!**
+# **Epex - Your dream in our hands!**
 
 # ** ABOUT US! **
 
