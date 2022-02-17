@@ -20,3 +20,8 @@
         * Native from Brazil || Advanced English || Fluent Spanish.
 
 **Our Purpose:**
+
+  The first point's, why Epex? thinking about it, we've got the answer. Follow us:
+  
+  => If you got a problem in your company, we can develop a new software with agility, practicality and quickness.
+    
