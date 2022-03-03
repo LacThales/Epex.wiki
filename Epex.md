@@ -6,30 +6,31 @@
 
 **Integrantes**
 
-   => **Thales de Oliveira Lacerda** R.A: 22.120.056-1
-
-        * Desenvolvedor Back-end (Java, Python);
-        * Brasileiro | Inglês avançado.
-
-   => **Hugo Linhares Oliveira** R.A: 22.120.046-2
-
-        * Desenvolvedor Front-end (ReactJS, AngularJS);
-        * Brasileiro | Inglês Intermediário.
-
    => **Gustavo Marques Lima** R.A: 22.120.005-8
 
         * Desenvolvedor de Fullstack (NodeJs, React Native, ReactJS)
         * Brasileiro | Inglês avançado | Espanhol fluente.
 
+   => **Hugo Linhares Oliveira** R.A: 22.120.046-2
+
+        * Desenvolvedor Front-end (ReactJS, AngularJS)
+        * Brasileiro | Inglês Intermediário.
+
    => **João Victor R.M.G. Canella** R.A: 22.120.054-6
 
         * Data Science (Python)
         * Brasileiro | Inglês avançado | Espanhol intermediário.
+
+   => **Thales de Oliveira Lacerda** R.A: 22.120.056-1
+
+        * Desenvolvedor Back-end (Java, Python)
+        * Brasileiro | Inglês avançado.
+
 ***
 
 ## **Nossa finalidade**
 
-  O primeiro ponto é, por que Epex? pensando nisso, nós temos a resposta. Siga-nos:
+  O primeiro ponto é: por que Epex? pensando nisso, nós temos a resposta. Siga-nos:
   
   => Se você tem um problema em sua empresa, podemos desenvolver um novo software com agilidade, praticidade e rapidez.
 
