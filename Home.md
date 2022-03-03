@@ -1,6 +1,6 @@
 **Epex - Seu sonho em nossas mãos!**
 
-## SOBRE NÓS
+## Sobre nós
 
 **Integrantes**
 
