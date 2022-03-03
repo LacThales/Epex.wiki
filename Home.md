@@ -25,7 +25,7 @@
         * Brasileiro || Inglês avançado || Espanhol intermediário.
 ***
 
-**Nossa finalidade:**
+## **Nossa finalidade:**
 
   O primeiro ponto é, por que Epex? pensando nisso, nós temos a resposta. Siga-nos:
   
@@ -33,7 +33,7 @@
 
 ***
 
-**Atividades:**
+## **Atividades:**
 
 *Artista independente*:
 - Preenche um formulário de cadastro com informações pessoais, de contato e profissionais (gênero musical, equipamentos, portfólio).
@@ -52,14 +52,14 @@
 
 ***
 
-**Fluxograma de Negócios:**
+## **Fluxograma de Negócios:**
 
 ![Business Flowchart](https://user-images.githubusercontent.com/69476070/156664925-233e1256-eadd-4a9f-9be7-5a20fe5560a5.png)
 
 
 ***
 
-**Fluxograma de Marketing:**
+## **Fluxograma de Marketing:**
 
 ![EPEX](https://user-images.githubusercontent.com/69476070/156662435-18ad6cfd-d137-4b11-b08a-7bfcc7c0ea04.png)
 
