@@ -1,6 +1,6 @@
 # **Epex - Your dream in our hands!**
 
-# ** ABOUT US! **
+## ABOUT US!
 
 **Managers:**
 
@@ -23,6 +23,7 @@
 
         * Data Science (Python)
         * Native from Brazil || Advanced English || Intermediary Spanish.
+***
 
 **Our Purpose:**
 
@@ -30,10 +31,36 @@
   
   => If you got a problem in your company, we can develop a new software with agility, practicality and quickness.
 
+***
+
+**Activities:**
+
+Independent Artist:
+- Fills out a registration form with personal, contact and professional information (musical genre, equipment, portfolio).
+- With the registration approved by Epex, he searches through a list of several venues for the one with the best fit.
+- Starts the negotiation with the Concert Hall.
+- It waits for the payment of the negotiated amount.
+- When the payment is confirmed, the event is held!
+
+Concert Hall:
+- Fills out the register with business information (CNPJ, Company name, Address) and infrastructure information (equipment offered, musical genre sought).
+- Waits for approval of the registration by Epex.
+- With the registration approved, waits for an artist to contact you.
+- Starts negotiating with the Independent Artist.
+- Did you get a match? Proceed to payment.
+- Payment confirmed, contracting process completed!
 
 ***
 
-![EPEX](https://user-images.githubusercontent.com/69476070/156662435-18ad6cfd-d137-4b11-b08a-7bfcc7c0ea04.png)
+**Business Flowchart:**
 
+![Business Flowchart](https://user-images.githubusercontent.com/69476070/156664925-233e1256-eadd-4a9f-9be7-5a20fe5560a5.png)
+
+
+***
+
+**Marketing Flowchart:**
+
+![EPEX](https://user-images.githubusercontent.com/69476070/156662435-18ad6cfd-d137-4b11-b08a-7bfcc7c0ea04.png)
 
 ***
