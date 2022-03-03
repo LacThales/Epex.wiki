@@ -1,65 +1,65 @@
-# **Epex - Your dream in our hands!**
+**Epex - Seu sonho em nossas mãos!**
 
-## ABOUT US!
+## SOBRE NÓS!
 
-**Managers:**
+**Integrantes:**
 
    => **Thales de Oliveira Lacerda** R.A: 22.120.056-1
 
-        *  Back-end developer (Java, Python);
-        *  Native from Brazil || Advanced English.
+        * Desenvolvedor Back-end (Java, Python);
+        * Brasileiro || Inglês avançado.
 
    => **Hugo Linhares Oliveira** R.A: 22.120.046-2
 
-        * Front-end developer (React Js, Angular JS);
-        * Native from Brazil || Intermediary English.
+        * Desenvolvedor Front-end (ReactJS, AngularJS);
+        * Brasileiro || Inglês Intermediário.
 
    => **Gustavo Marques Lima** R.A: 22.120.005-8
 
-        * Full-stack developer (Node Js, React Native, React JS);
-        * Native from Brazil || Advanced English || Fluent Spanish.
+        * Desenvolvedor de Fullstack (NodeJs, React Native, ReactJS)
+        * Brasileiro || Inglês avançado | Espanhol fluente.
 
    => **João Victor R.M.G. Canella** R.A: 22.120.054-6
 
         * Data Science (Python)
-        * Native from Brazil || Advanced English || Intermediary Spanish.
+        * Brasileiro || Inglês avançado || Espanhol intermediário.
 ***
 
-**Our Purpose:**
+**Nossa finalidade:**
 
-  The first point's, why Epex? thinking about it, we've got the answer. Follow us:
+  O primeiro ponto é, por que Epex? pensando nisso, nós temos a resposta. Siga-nos:
   
-  => If you got a problem in your company, we can develop a new software with agility, practicality and quickness.
+  => Se você tem um problema em sua empresa, podemos desenvolver um novo software com agilidade, praticidade e rapidez.
 
 ***
 
-**Activities:**
+**Atividades:**
 
-Independent Artist:
-- Fills out a registration form with personal, contact and professional information (musical genre, equipment, portfolio).
-- With the registration approved by Epex, he searches through a list of several venues for the one with the best fit.
-- Starts the negotiation with the Concert Hall.
-- It waits for the payment of the negotiated amount.
-- When the payment is confirmed, the event is held!
+*Artista independente*:
+- Preenche um formulário de cadastro com informações pessoais, de contato e profissionais (gênero musical, equipamentos, portfólio).
+- Com a inscrição aprovada pela Epex, ele procura através de uma lista de vários locais para aquele com melhor fit.
+- Inicia a negociação com a casa de shows.
+- Aguarda o pagamento do valor negociado.
+- Quando o pagamento é confirmado, o evento é realizado!
 
-Concert Hall:
-- Fills out the register with business information (CNPJ, Company name, Address) and infrastructure information (equipment offered, musical genre sought).
-- Waits for approval of the registration by Epex.
-- With the registration approved, waits for an artist to contact you.
-- Starts negotiating with the Independent Artist.
-- Did you get a match? Proceed to payment.
-- Payment confirmed, contracting process completed!
+*Casa de shows*:
+- Preenche o cadastro com informações comerciais (CNPJ, razão social, endereço) e informações de infraestrutura (equipamento oferecido, gênero musical procurado).
+- Aguarda a aprovação do registro pela Epex.
+- Com o cadastro aprovado, aguarda que um artista entre em contato com você.
+- Começa a negociar com o Artista Independente.
+- Deu match? Segue para o pagamento.
+- Pagamento confirmado, processo de contratação concluído!
 
 ***
 
-**Business Flowchart:**
+**Fluxograma de Negócios:**
 
 ![Business Flowchart](https://user-images.githubusercontent.com/69476070/156664925-233e1256-eadd-4a9f-9be7-5a20fe5560a5.png)
 
 
 ***
 
-**Marketing Flowchart:**
+**Fluxograma de Marketing:**
 
 ![EPEX](https://user-images.githubusercontent.com/69476070/156662435-18ad6cfd-d137-4b11-b08a-7bfcc7c0ea04.png)
 
