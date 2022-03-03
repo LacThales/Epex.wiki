@@ -1,6 +1,6 @@
 **Seu sonho em nossas mãos!**
 
-![Logo](https://user-images.githubusercontent.com/69476070/156668366-37fbc829-5106-401a-a7eb-00b4a24b6384.png)
+![EPEX (2)](https://user-images.githubusercontent.com/69476070/156668819-1d700c17-f966-4c66-9439-63ba4c795c40.png)
 
 ## Sobre nós
 
