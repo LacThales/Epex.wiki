@@ -1,5 +1,7 @@
 **Epex - Seu sonho em nossas mãos!**
 
+![Logo](https://user-images.githubusercontent.com/69476070/156668366-37fbc829-5106-401a-a7eb-00b4a24b6384.png)
+
 ## Sobre nós
 
 **Integrantes**
