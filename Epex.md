@@ -57,7 +57,7 @@
 
 ## **Fluxograma de Negócios**
 
-![Business Flowchart](https://user-images.githubusercontent.com/69476070/156664925-233e1256-eadd-4a9f-9be7-5a20fe5560a5.png)
+![diagrama_de_negocio drawio](https://user-images.githubusercontent.com/63318165/159984822-a8a4f107-c85d-4009-8cc5-063a952554e9.png)
 
 
 ***
