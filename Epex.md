@@ -92,6 +92,9 @@ Casa de Show
 <img src="https://user-images.githubusercontent.com/63318165/161164101-90c63de0-4aa0-48be-9062-f105a15ce095.png" height="500" width="300" />
 <img src="https://user-images.githubusercontent.com/63318165/161164104-26090583-685c-4461-81fb-95c17b2f3db2.png" height="500" width="300" />
 
+*Pagamento - Gustavo*
+<img src="https://user-images.githubusercontent.com/69476070/161166070-c77fdd22-4fc2-43ca-8ef6-b951c5e40d18.png" />
+
 *Agendamento - Hugo*
 
 Artista
@@ -109,4 +112,3 @@ Casa de Show
 <img src="https://user-images.githubusercontent.com/72151253/161165528-272ebd45-3bc1-48d9-9f16-68162e6a6a41.png" height="500" width="300" />
 <img src="https://user-images.githubusercontent.com/72151253/161165531-14217117-6625-4e42-b7fd-0646a6c63738.png" height="500" width="300" />
 <img src="https://user-images.githubusercontent.com/72151253/161165532-5f15da2d-fa73-440b-a33d-e4677b22a2bf.png" height="500" width="300" />
-
