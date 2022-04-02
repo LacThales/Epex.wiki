@@ -92,6 +92,21 @@ Casa de Show
 <img src="https://user-images.githubusercontent.com/63318165/161164101-90c63de0-4aa0-48be-9062-f105a15ce095.png" height="500" width="300" />
 <img src="https://user-images.githubusercontent.com/63318165/161164104-26090583-685c-4461-81fb-95c17b2f3db2.png" height="500" width="300" />
 
+*Marketing (Premium) - João Victor*
+
+Artista
+
+<img src="https://user-images.githubusercontent.com/102771920/161169591-f1c794b6-c885-44e7-9898-3a0a601fcb22.png" height="500" width="300" />
+<img src="https://user-images.githubusercontent.com/102771920/161169593-9561d6e8-4e9f-4c9d-9566-17455a82f8e2.png" height="500" width="300" />
+<img src="https://user-images.githubusercontent.com/102771920/161169594-bf2e094e-1358-4d7f-9631-2c74c1feb231.png" height="500" width="300" />
+<img src="https://user-images.githubusercontent.com/102771920/161169595-1b433025-43c9-49ad-8565-2fc70c9003bc.png" height="500" width="300" />
+
+Casa de Show
+
+<img src="https://user-images.githubusercontent.com/102771920/161169610-9178c4c6-7199-4689-8277-291c4ebc0ca0.png" height="500" width="300" />
+<img src="https://user-images.githubusercontent.com/102771920/161169614-2b300cea-07f5-4671-9403-15c0400bdd4a.png" height="500" width="300" />
+<img src="https://user-images.githubusercontent.com/102771920/161169615-befb5e1b-f900-4105-814c-356317889a36.png" height="500" width="300" />
+
 *Pagamento - Gustavo*
 <img src="https://user-images.githubusercontent.com/69476070/161166070-c77fdd22-4fc2-43ca-8ef6-b951c5e40d18.png" />
 
