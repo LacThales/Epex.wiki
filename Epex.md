@@ -8,9 +8,9 @@
 
   **O primeiro ponto é: Por que Epex?**
   
-  Surgimos da necessidade de atender casas de show que precisam de bons profissionais para realizar seus eventos e de artistas independentes que estão a procurar de impulsionar sua carreira.
+  Surgimos da necessidade de atender casas de show que precisam de bons profissionais para realizar seus eventos e de artistas independentes que estão procurando impulsionar sua carreira.
 
-  Dessa maneira, conectamos artistas e casas de show para que dêem o match perfeito!
+  Dessa maneira, conectamos artistas e casas de show para que deem o match perfeito!
 
 ## *Integrantes*
 
@@ -44,14 +44,14 @@ Conheça um pouco de quem faz a Epex acontecer:
 
 Conheça o fluxo de uso do aplicativo que o artista ou a casa de show pode fazer:
 
-## *Artista independente*:
+## *Artista independente*
 - Preenche um formulário de cadastro com informações pessoais, de contato e profissionais (gênero musical, equipamentos, portfólio).
 - Com a inscrição aprovada pela Epex, ele procura através de uma lista de vários locais para aquele com melhor fit.
-- Inicia a negociação com a casa de shows.
+- Inicia a negociação com a casa de show.
 - Aguarda o pagamento do valor negociado.
 - Quando o pagamento é confirmado, o evento é realizado!
 
-## *Casa de shows*:
+## *Casa de show*
 - Preenche o cadastro com informações comerciais (CNPJ, razão social, endereço) e informações de infraestrutura (equipamento oferecido, gênero musical procurado).
 - Aguarda a aprovação do registro pela Epex.
 - Com o cadastro aprovado, aguarda que um artista entre em contato com você.
@@ -93,7 +93,7 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 ***
 
-### Casa de shows
+### Casa de show
 
 <img src="https://user-images.githubusercontent.com/63318165/161164097-f259c6f0-62b0-4459-b437-8091c9a2e553.png" height="500" width="300" />
 <img src="https://user-images.githubusercontent.com/63318165/161164100-0ae5ba8b-db74-4fee-8119-a8579de5646d.png" height="500" width="300" />
@@ -113,7 +113,7 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 ***
 
-### Casa de shows
+### Casa de show
 
 <img src="https://user-images.githubusercontent.com/102771920/161169610-9178c4c6-7199-4689-8277-291c4ebc0ca0.png" height="500" width="300" />
 <img src="https://user-images.githubusercontent.com/102771920/161169614-2b300cea-07f5-4671-9403-15c0400bdd4a.png" height="500" width="300" />
@@ -138,7 +138,7 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 ***
 
-### Casa de shows
+### Casa de show
 
 <img src="https://user-images.githubusercontent.com/72151253/161165522-830185fc-8667-4ea0-bd39-7b56b378cc40.png" height="500" width="300" />
 <img src="https://user-images.githubusercontent.com/72151253/161165523-ccd55642-8f3f-41f4-8a9e-98a7bd171494.png" height="500" width="300" />
