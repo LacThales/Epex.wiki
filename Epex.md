@@ -145,3 +145,29 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 <img src="https://user-images.githubusercontent.com/72151253/161165528-272ebd45-3bc1-48d9-9f16-68162e6a6a41.png" height="500" width="300" />
 <img src="https://user-images.githubusercontent.com/72151253/161165531-14217117-6625-4e42-b7fd-0646a6c63738.png" height="500" width="300" />
 <img src="https://user-images.githubusercontent.com/72151253/161165532-5f15da2d-fa73-440b-a33d-e4677b22a2bf.png" height="500" width="300" />
+
+# **Casos de uso**
+
+## *Descrição*
+
+### Atores
+
+- Artista
+- Casa de show
+
+### Casos de uso
+
+1. **Acesso autenticado:** Funcionalidade geral que ocorre a validação do cadastro do artista e da casa de show. É dependência para que as demais funções possam ser utilizadas.
+2. **Solicita lista de casas de show:** Funcionalidade usada pelo artista para encontrar casas de show do seu interesse.
+3. **Solicita lista de artistas:** Funcionalidade usada pelas casas de show para encontrar artistas do seu interesse.
+4. **Curte ou dispensa casas de show:** Funcionalidade disponível para que os artistas escolham as casas de show que mais o chamaram a atenção para seguir com uma possível negociação.
+5. **Envia proposta de valor:** Funcionalidade disponível para os artistas enviarem uma proposta de cobrança pela realização do show ou evento.
+6. **Aceita ou recusa propostas:** Funcionalidade disponível para que as casas de show possam aceitar ou não um valor para a realização do evento proposto pelo artista.
+7. **Assina o premium e impulsiona o perfil:** Funcionalidade disponível para o artista ou casa de show que deseja melhor a sua visibilidade na listagem dos usuários.
+8. **Realiza o agendamento:** Funcionalidade disponível para o artista após o aceite de uma proposta de valor, a qual se escolhe data e horário do evento.
+9. **Realiza o pagamento:** Funcionalidade disponível para pagamento dos artistas pelas casas de show após o agendamento.
+10. **Aceita ou recusa agendamentos:** Funcionalidade disponível para as casas de show para que possam aceitar ou recusaram uma data e hora propostas pelo artista.
+
+## *Diagrama de casos de uso*
+
+![Diagrama de casos de uso - Epex](https://user-images.githubusercontent.com/72151253/163737895-57d58a2a-9b7b-4a81-9ee8-d445c0b2e61a.png)
