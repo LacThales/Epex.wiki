@@ -163,7 +163,7 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 4. **Curte ou dispensa casas de show:** Funcionalidade disponível para que os artistas escolham as casas de show que mais o chamaram a atenção para seguir com uma possível negociação.
 5. **Envia proposta de valor:** Funcionalidade disponível para os artistas enviarem uma proposta de cobrança pela realização do show ou evento.
 6. **Aceita ou recusa propostas:** Funcionalidade disponível para que as casas de show possam aceitar ou não um valor para a realização do evento proposto pelo artista.
-7. **Assina o premium e impulsiona o perfil:** Funcionalidade disponível para o artista ou casa de show que deseja melhor a sua visibilidade na listagem dos usuários.
+7. **Assina o premium e impulsiona o perfil:** Funcionalidade disponível para o artista ou casa de show que deseja melhorar sua visibilidade na listagem dos usuários.
 8. **Realiza o agendamento:** Funcionalidade disponível para o artista após o aceite de uma proposta de valor, a qual se escolhe data e horário do evento.
 9. **Realiza o pagamento:** Funcionalidade disponível para pagamento dos artistas pelas casas de show após o agendamento.
 10. **Aceita ou recusa agendamentos:** Funcionalidade disponível para as casas de show para que possam aceitar ou recusaram uma data e hora propostas pelo artista.
