@@ -148,26 +148,248 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 # **Casos de uso**
 
-## *Descrição*
-
-### Atores
+## *Atores*
 
 - Artista
 - Casa de show
 
-### Casos de uso
-
-1. **Acesso autenticado:** Funcionalidade geral que ocorre a validação do cadastro do artista e da casa de show. É dependência para que as demais funções possam ser utilizadas.
-2. **Solicita lista de casas de show:** Funcionalidade usada pelo artista para encontrar casas de show do seu interesse.
-3. **Solicita lista de artistas:** Funcionalidade usada pelas casas de show para encontrar artistas do seu interesse.
-4. **Curte ou dispensa casas de show:** Funcionalidade disponível para que os artistas escolham as casas de show que mais o chamaram a atenção para seguir com uma possível negociação.
-5. **Envia proposta de valor:** Funcionalidade disponível para os artistas enviarem uma proposta de cobrança pela realização do show ou evento.
-6. **Aceita ou recusa propostas:** Funcionalidade disponível para que as casas de show possam aceitar ou não um valor para a realização do evento proposto pelo artista.
-7. **Assina o premium e impulsiona o perfil:** Funcionalidade disponível para o artista ou casa de show que deseja melhorar sua visibilidade na listagem dos usuários.
-8. **Realiza o agendamento:** Funcionalidade disponível para o artista após o aceite de uma proposta de valor, a qual se escolhe data e horário do evento.
-9. **Realiza o pagamento:** Funcionalidade disponível para pagamento dos artistas pelas casas de show após o agendamento.
-10. **Aceita ou recusa agendamentos:** Funcionalidade disponível para as casas de show para que possam aceitar ou recusaram uma data e hora propostas pelo artista.
-
 ## *Diagrama de casos de uso*
 
 ![Diagrama de casos de uso - Epex](https://user-images.githubusercontent.com/72151253/163737895-57d58a2a-9b7b-4a81-9ee8-d445c0b2e61a.png)
+
+## *Especificação dos casos de uso*
+
+### **Acesso autenticado (João Victor)**
+**Descrição:** Funcionalidade geral que ocorre a validação do cadastro do artista e da casa de show. É dependência para que as demais funções possam ser utilizadas.
+
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais.
+
+**Pós-condição:** O sistema fica disponível para as demais funcionalidades.
+
+**Atores:** Casa de show e Artista.
+
+**Fluxo principal:**
+1. O Artista Insere o CPF dele no sistema de LOGIN do usuário.
+2. O Artista Insere a SENHA dele no sistema de SENHA do usuário.
+3. O Artista submete as informações de LOGIN e SENHA no sistema.
+4. O Sistema valida as informações de CPF e SENHA do Artista com as informações no banco de dados.
+5. O Sistema autentica o Artista usuário no sistema e disponibiliza as demais funcionalidades.
+
+**Fluxo alternativo:** 
+
+1.1. A Casa de Show Insere o CNPJ dele no sistema de LOGIN do usuário.<br>
+2.1. A Casa de Show Insere a SENHA dele no sistema de SENHA do usuário.<br>
+3.1. A Casa de Show submete as informações de LOGIN e SENHA no sistema.<br>
+4.1. O Sistema valida as informações de CPF e SENHA da Casa de Show com as informações no banco de dados.<br>
+5.1. O Sistema autentica a Casa de Show usuário no sistema e disponibiliza as demais funcionalidades.<br>
+5.2. Caso o LOGIN e SENHA do Artista não conste no banco de dados volta para o passo 1.<br>
+5.3. Caso o LOGIN e SENHA da Casa de Show não conste no banco de dados volta para o passo 1.1.<br>
+
+***
+
+### **Solicita lista de casas de show (Thales)**
+
+**Descrição:** Funcionalidade usada pelo artista para encontrar casas de show do seu interesse.
+
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado e precisa ser um artista.
+
+**Pós-condição:** O sistema disponibiliza as opções de Match ou Pass para que possa encontrar a casa de show que mais se adeque ao artista.
+
+**Atores:** Artista.
+
+**Fluxo principal:** 
+1. O artista solicita uma lista de casas de show.
+2. O sistema recebe a solicitação da lista de casa de show .
+3. O sistema retorna uma lista de casas de show sem filtro.
+
+**Fluxo alternativo:** 
+
+1.1. O artista terá uma lista de casas de show com filtro.<br>
+2.1. O sistema faz as validações desses filtros ( Ex.: Distância, estrelas, premium).<br>
+3.1.  Retorna a lista de busca com os filtros.<br>
+
+***
+
+### **Solicita lista de artistas (Thales)**
+
+**Descrição:** Funcionalidade usada pelas casas de show para encontrar artistas do seu interesse.
+
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado e precisa ser uma casa de show.
+
+**Pós-condição:** O sistema disponibiliza as opções de Match ou Pass para que possa encontrar um artista para o seu evento.
+
+**Atores:** Casa de show.
+
+**Fluxo principal:** 
+1. A casa de show solicita uma lista de artistas.
+2. O sistema recebe a solicitação da lista de artistas.
+3. O sistema retorna uma lista de artistas sem filtro.
+
+**Fluxo alternativo:** 
+
+1.1 A casa de show terá uma lista de artistas com filtro.<br>
+2.1 O sistema faz as validações desses filtros ( Ex.: Distância, estrelas, premium).<br>
+3.1  Retorna a lista de busca com os filtros.<br>
+
+***
+
+### **Curte ou dispensa casas de show (Thales)**
+
+**Descrição:** Funcionalidade disponível para que os artistas escolham as casas de show que mais o chamaram a atenção para seguir com uma possível negociação.
+
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado, precisa ser um artista e precisa ter solicitado uma lista de casas de show.
+
+**Pós-condição:** O sistema disponibilizará a conexão com a casa de show.
+
+**Atores:** Artista.
+
+**Fluxo principal:** 
+1. O artista após ter a lista de casas de show e, encontrar uma de sua preferência, poderá optar pelo match;
+2. O sistema registra o Match e volta o artista para a tela de busca;
+3. O artista após o match, deverá aguardar o retorno da casa de show, para então ambas as partes poderem se contactar;
+4. O sistema registra ambos os Matchs e sincroniza ambas as partes para se contactar;
+5. O artista volta à página de busca, onde poderá optar por buscar por outras casas de show em paralelo.
+
+**Fluxo alternativo:** 
+
+1.1. O artista após ter a lista de casas de show e, não encontrar uma de sua preferência, poderá optar pelo Pass.<br>
+2.1. O sistema registra o Pass para não mostrar a casa de show novamente.<br>
+3.1. O artista após o pass, a casa de show não aparecerá mais para o artista, pois, o sistema identifica que não é a preferência do mesmo.<br>
+3.2. O artista volta à página de busca, onde poderá optar por outras casas de show e encontrar seu Match.<br>
+
+***
+
+### **Envia proposta de valor (Hugo)**
+
+**Descrição:** Funcionalidade disponível para os artistas enviarem uma proposta de cobrança pela realização do show ou evento.
+
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado ter dado match com uma casa de show.
+
+**Pós-condição:** A proposta do artista é enviada pelo sistema para a casa de show.
+
+**Atores:** Artista
+
+**Fluxo principal:**
+1. O artista escolhe um valor para a realização do evento em reais e confirma o envio.
+2. O sistema registra a proposta com o valor escolhido pelo artista e envia para a casa de show.
+3. O sistema retorna uma confirmação do envio para o artista.
+
+**Fluxo alternativo:** N/A
+
+***
+
+### **Aceita ou recusa propostas (Hugo)**
+
+**Descrição:** Funcionalidade disponível para que as casas de show possam aceitar ou não um valor para a realização do evento proposto pelo artista.
+
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado, ter dado match com uma casa de show.
+
+**Pós-condição:** O sistema registra a aceitação e disponibiliza para o artista o agendamento.
+
+**Atores:** Casa de show.
+
+**Fluxo principal:**
+1. O sistema mostra para a casa de show uma proposta enviada por um artista que deu match.
+2. A casa de show analisa e aceita a proposta.
+3. O sistema recebe a aceitação da proposta e libera a possibilidade de agendamento pelo artista.
+4. O sistema retorna uma confirmação para a casa de show de que o agendamento já pode ser realizado pelo artista.
+
+**Fluxo alternativo:** 
+
+2.1. A Casa de show analisa a proposta e a recusa.<br>
+3.1 O sistema recebe a recusa da proposta e solicita uma nova proposta do artista.<br>
+4.1. O sistema retorna uma confirmação para a casa de show de que foi solicitada a criação de uma nova proposta pelo artista.<br>
+
+***
+
+### **Assina o premium e impulsiona o perfil (Gustavo)**
+
+**Descrição:** Funcionalidade disponível para o artista ou casa de show que deseja melhorar sua visibilidade na listagem dos usuários.
+
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado, e ter cadastrado o meio de pagamento no sistema.
+
+**Pós-condição:** O sistema Impulsiona o perfil, muda o status do usuário para premium e disponibiliza vantagens exclusivas.
+
+**Atores:** Artista e Casa de show.
+
+**Fluxo principal:**
+1. O sistema oferece o plano premium.
+2. O artista/casa de show é direcionado ao pagamento.
+3. O sistema aguarda a confirmação de pagamento.
+4. Após a confirmação o sistema muda o status para premium.
+5. O sistema impulsiona o perfil para aparecer melhor em todos os tipos de busca.
+
+**Fluxo alternativo:** 
+
+4.1. Pagamento não efetuado<br>
+4.2. O sistema redireciona o usuário a tela inicial<br>
+
+***
+
+### **Realiza o pagamento (Gustavo)**
+
+**Descrição:** Funcionalidade disponível para o artista após o aceite de uma proposta de valor, a qual se escolhe data e horário do evento.
+
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado, ter dado match com uma casa de show e aceito a proposta e preenchido as informações para a transação bancária.
+
+**Pós-condição:** O sistema retém o valor até que o evento seja concluído.
+
+**Atores:** Casa de show.
+
+**Fluxo principal:**
+1. O sistema oferece opções de pagamento.
+2. A casa de show elege a opção desejada.
+3. A casa de show faz o cadastro de seus dados bancários.
+4. A casa de show efetua o pagamento.
+5. O sistema recebe o pagamento.
+
+**Fluxo alternativo:** 
+
+5.1. O sistema rejeita o pagamento.<br>
+5.2. O sistema retorna uma resposta de não realizado.<br>
+
+***
+
+### **Realiza o agendamento (João Victor)**
+
+**Descrição:** Funcionalidade disponível para pagamento dos artistas pelas casas de show após o agendamento.
+
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado, ter dado match com uma casa de show, aceito a proposta e efetuado o pagamento.
+
+**Pós-condição:** O sistema envia a proposta de agendamento para a Casa de show.
+
+**Atores:** Artista.
+
+**Fluxo principal:**
+1. O Artista Insere uma Data no sistema.
+2. O Artista Insere um Horário no sistema.
+3. O Artista submete as informações de Data e Horário no sistema.
+4. O Sistema envia as informações de Data e Hora fornecidas pelo Artista para a Casa de Show.
+5. O sistema retorna uma confirmação do envio para o artista.
+
+**Fluxo alternativo:** N/A
+
+***
+
+### **Aceita ou recusa agendamentos (João Victor)**
+
+**Descrição:** Funcionalidade disponível para as casas de show para que possam aceitar ou recusar uma data e hora propostas pelo artista.
+
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado, ter dado match com uma casa de show, aceito a proposta e efetuado o pagamento.
+
+**Pós-condição:** Se o agendamento foi aceito, o sistema irá liberar o valor para o artista após a data acordada.
+
+**Atores:** Casa de show.
+
+**Fluxo principal:**
+1. O sistema mostra para a casa de show um agendamento enviado por um artista que deu match.
+2. A Casa de show analisa a agenda da mesma e verifica a disponibilidade para o artista.
+3. A Casa de show aceita e insere no sistema o agendamento. 
+4. O sistema recebe da casa de show o agendamento.
+5. O sistema manda para a casa de show e ao artista uma confirmação do agendamento.
+
+**Fluxo alternativo:** 
+
+3.1 A casa de show recusa o agendamento.<br>
+4.1 O sistema recebe a recusa do agendamento e solicita um novo agendamento ao artista.<br>
+5.1. O sistema retorna uma confirmação para a casa de show de que foi solicitada a criação de uma nova agendamento pelo artista.<br>
