@@ -306,7 +306,8 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 **Fluxo principal:**
 1. O sistema oferece o plano premium.
-2. O artista/casa de show é direcionado ao pagamento.
+2. O artista/casa de show elege a opção Premium.
+2. O sistema direciona ao core de pagamento.
 3. O sistema aguarda a confirmação de pagamento.
 4. Após a confirmação o sistema muda o status para premium.
 5. O sistema impulsiona o perfil para aparecer melhor em todos os tipos de busca.
@@ -330,15 +331,17 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 **Fluxo principal:**
 1. O sistema oferece opções de pagamento.
-2. A casa de show elege a opção desejada.
-3. A casa de show faz o cadastro de seus dados bancários.
+2. A casa de show elege a opção desejada. (opção desejada: PIX)
+3. O sistema retorna o PIX.
 4. A casa de show efetua o pagamento.
-5. O sistema recebe o pagamento.
+5. O sistema aguardo o pagamento.
+6. O sistema recebe o pagamento.
 
 **Fluxo alternativo:** 
 
 5.1. O sistema rejeita o pagamento.<br>
 5.2. O sistema retorna uma resposta de não realizado.<br>
+5.3. o sistema retorna ao passo 1.
 
 ***
 
