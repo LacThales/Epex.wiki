@@ -155,37 +155,9 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 ## *Diagrama de casos de uso*
 
-![Diagrama de casos de uso - Epex](https://user-images.githubusercontent.com/72151253/163737895-57d58a2a-9b7b-4a81-9ee8-d445c0b2e61a.png)
+![Diagrama de casos de uso - Epex](https://user-images.githubusercontent.com/72151253/165861645-86c86eea-cf95-459f-b1f4-b90168b4c1cc.png)
 
 ## *Especificação dos casos de uso*
-
-### **Acesso autenticado (João Victor)**
-**Descrição:** Funcionalidade geral que ocorre a validação do cadastro do artista e da casa de show. É dependência para que as demais funções possam ser utilizadas.
-
-**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais.
-
-**Pós-condição:** O sistema fica disponível para as demais funcionalidades.
-
-**Atores:** Casa de show e Artista.
-
-**Fluxo principal:**
-1. O Artista Insere o CPF dele no sistema de LOGIN do usuário.
-2. O Artista Insere a SENHA dele no sistema de SENHA do usuário.
-3. O Artista submete as informações de LOGIN e SENHA no sistema.
-4. O Sistema valida as informações de CPF e SENHA do Artista com as informações no banco de dados.
-5. O Sistema autentica o Artista usuário no sistema e disponibiliza as demais funcionalidades.
-
-**Fluxo alternativo:** 
-
-1.1. A Casa de Show Insere o CNPJ dele no sistema de LOGIN do usuário.<br>
-2.1. A Casa de Show Insere a SENHA dele no sistema de SENHA do usuário.<br>
-3.1. A Casa de Show submete as informações de LOGIN e SENHA no sistema.<br>
-4.1. O Sistema valida as informações de CPF e SENHA da Casa de Show com as informações no banco de dados.<br>
-5.1. O Sistema autentica a Casa de Show usuário no sistema e disponibiliza as demais funcionalidades.<br>
-5.2. Caso o LOGIN e SENHA do Artista não conste no banco de dados volta para o passo 1.<br>
-5.3. Caso o LOGIN e SENHA da Casa de Show não conste no banco de dados volta para o passo 1.1.<br>
-
-***
 
 ### **Solicita lista de casas de show (Thales)**
 
@@ -233,29 +205,49 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 ***
 
-### **Curte ou dispensa casas de show (Thales)**
+### **Avalia casas de show (Thales)**
 
-**Descrição:** Funcionalidade disponível para que os artistas escolham as casas de show que mais o chamaram a atenção para seguir com uma possível negociação.
+**Descrição:** Funcionalidade disponível para que as casas de show escolham os artistas que mais chamaram a atenção para seguir com uma possível negociação.
 
-**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado, precisa ser um artista e precisa ter solicitado uma lista de casas de show.
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado, precisa ser um artista e precisa ter solicitado uma lista de casas de shows.
 
-**Pós-condição:** O sistema disponibilizará a conexão com a casa de show.
+**Pós-condição:** O sistema disponibilizará a conexão com a casa de show escolhida.
 
 **Atores:** Artista.
 
 **Fluxo principal:** 
-1. O artista após ter a lista de casas de show e, encontrar uma de sua preferência, poderá optar pelo match;
-2. O sistema registra o Match e volta o artista para a tela de busca;
-3. O artista após o match, deverá aguardar o retorno da casa de show, para então ambas as partes poderem se contactar;
-4. O sistema registra ambos os Matchs e sincroniza ambas as partes para se contactar;
-5. O artista volta à página de busca, onde poderá optar por buscar por outras casas de show em paralelo.
+1. O artista após estar na tela de busca de casas de shows, curte uma de sua preferência.
+2. O sistema registra a curtida e retorna a tela de busca de casas de shows;
+3. O artista após a curtida, deverá aguardar o retorno do sistema com a resposta da casa de show.
+4. O sistema registra ambas curtidas, sincroniza as partes para o Match e retorna a confirmação de match para o artista.
 
 **Fluxo alternativo:** 
 
-1.1. O artista após ter a lista de casas de show e, não encontrar uma de sua preferência, poderá optar pelo Pass.<br>
-2.1. O sistema registra o Pass para não mostrar a casa de show novamente.<br>
-3.1. O artista após o pass, a casa de show não aparecerá mais para o artista, pois, o sistema identifica que não é a preferência do mesmo.<br>
-3.2. O artista volta à página de busca, onde poderá optar por outras casas de show e encontrar seu Match.<br>
+1.1. O artista após estar na tela de busca de casas de shows, dispensa uma casa mostrada.<br>
+2.1. O sistema registra a dispensa e retorna a tela de busca de casas de shows sem a casa de show dispensada.<br>
+
+***
+
+### **Avalia artistas (Hugo)**
+
+**Descrição:** Funcionalidade disponível para que as casas de show escolham os artistas que mais chamaram a atenção para seguir com uma possível negociação.
+
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado, precisa ser uma casa de show e precisa ter solicitado uma lista de artistas.
+
+**Pós-condição:** O sistema disponibilizará a conexão com o artista escolhido.
+
+**Atores:** Casa de show.
+
+**Fluxo principal:** 
+1. A casa de show após estar na tela de busca de artistas, curte um de sua preferência.
+2. O sistema registra a curtida e retorna a tela de busca de artistas;
+3. A casa de show após a curtida, deverá aguardar o retorno do sistema com a resposta do artista.
+4. O sistema registra ambas curtidas, sincroniza as partes para o Match e retorna a confirmação de match para a casa de show.
+
+**Fluxo alternativo:** 
+
+1.1. A casa de show após estar na tela de busca de artistas, dispensa um artista mostrado.<br>
+2.1. O sistema registra a dispensa e retorna a tela de busca de artistas sem o artista dispensado.<br>
 
 ***
 
@@ -263,7 +255,7 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 **Descrição:** Funcionalidade disponível para os artistas enviarem uma proposta de cobrança pela realização do show ou evento.
 
-**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado ter dado match com uma casa de show.
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado e ter dado match com uma casa de show.
 
 **Pós-condição:** A proposta do artista é enviada pelo sistema para a casa de show.
 
@@ -278,11 +270,11 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 ***
 
-### **Aceita ou recusa propostas (Hugo)**
+### **Avalia propostas (Hugo)**
 
 **Descrição:** Funcionalidade disponível para que as casas de show possam aceitar ou não um valor para a realização do evento proposto pelo artista.
 
-**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado, ter dado match com uma casa de show.
+**Pré-condição:** O usuário precisa ser cadastrado no sistema e ter preenchido os dados pessoais, precisa estar autenticado e ter dado match com uma casa de show.
 
 **Pós-condição:** O sistema registra a aceitação e disponibiliza para o artista o agendamento.
 
@@ -326,7 +318,7 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 ***
 
-### **Realiza o pagamento (Gustavo)**
+### **Realiza pagamento (Gustavo)**
 
 **Descrição:** Funcionalidade disponível para o artista após o aceite de uma proposta de valor, a qual se escolhe data e horário do evento.
 
@@ -350,7 +342,7 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 ***
 
-### **Realiza o agendamento (João Victor)**
+### **Realiza agendamento (João Victor)**
 
 **Descrição:** Funcionalidade disponível para pagamento dos artistas pelas casas de show após o agendamento.
 
@@ -371,7 +363,7 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 ***
 
-### **Aceita ou recusa agendamentos (João Victor)**
+### **Avalia agendamentos (João Victor)**
 
 **Descrição:** Funcionalidade disponível para as casas de show para que possam aceitar ou recusar uma data e hora propostas pelo artista.
 
