@@ -307,7 +307,7 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 **Fluxo principal:**
 1. O sistema oferece o plano premium.
 2. O artista/casa de show elege a opção Premium.
-2. O sistema direciona ao core de pagamento.
+2. O sistema direciona ao core de pagamento.(o sistema chama o caso de uso de pagamento "realiza pagamento", no diagrama ter um include com pagamento)
 3. O sistema aguarda a confirmação de pagamento.
 4. Após a confirmação o sistema muda o status para premium.
 5. O sistema impulsiona o perfil para aparecer melhor em todos os tipos de busca.
@@ -356,8 +356,8 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 **Atores:** Artista.
 
 **Fluxo principal:**
-1. O Artista Insere uma Data no sistema.
-2. O Artista Insere um Horário no sistema.
+1. O Artista informa uma Data e hora de agendamento.
+2. O Sistema coleta as informações de Data e Hora do agendamento.
 3. O Artista submete as informações de Data e Horário no sistema.
 4. O Sistema envia as informações de Data e Hora fornecidas pelo Artista para a Casa de Show.
 5. O sistema retorna uma confirmação do envio para o artista.
@@ -379,7 +379,7 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 **Fluxo principal:**
 1. O sistema mostra para a casa de show um agendamento enviado por um artista que deu match.
 2. A Casa de show analisa a agenda da mesma e verifica a disponibilidade para o artista.
-3. A Casa de show aceita e insere no sistema o agendamento. 
+3. A Casa de show aceita e insere no sistema o agendamento.
 4. O sistema recebe da casa de show o agendamento.
 5. O sistema manda para a casa de show e ao artista uma confirmação do agendamento.
 
