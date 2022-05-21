@@ -388,3 +388,9 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 3.1 A casa de show recusa o agendamento.<br>
 4.1 O sistema recebe a recusa do agendamento e solicita um novo agendamento ao artista.<br>
 5.1. O sistema retorna uma confirmação para a casa de show de que foi solicitada a criação de uma nova agendamento pelo artista.<br>
+
+***
+
+## *Diagrama de domínio*
+
+![Diagrama de Domínio](https://user-images.githubusercontent.com/72151253/169671607-c223c880-51fe-4b55-96de-0fbf28a41df8.png)
