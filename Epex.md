@@ -394,3 +394,46 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 ## *Diagrama de domínio*
 
 ![Diagrama de Domínio](https://user-images.githubusercontent.com/72151253/169671607-c223c880-51fe-4b55-96de-0fbf28a41df8.png)
+
+## *Dicionário de dados*
+
+### **Classe Artista**
+- CPF: Número do Cadastro de Pessoa Física (chave primária)
+- Nome: Nome completo do artista
+- Endereço: Composto por rua, número, bairro, cidade e estado
+- Gêneros Musicais: Lista de preferência dos gêneros musicais do artista
+- Status Premium: Armazena se o artista possui premium ou não
+
+***
+
+### **Classe Proposta**
+- Id: Número de identificação da proposta (chave primária)
+- Valor: Valor proposto pelo artista em Reais
+- Status: Armazena o estado da proposta (aceita, recusada ou pendente)
+
+***
+
+### **Classe Casa de show**
+- CNPJ: Número do Cadastro Nacional da Pessoa Jurídica (chave primária)
+- Nome: 'Nome fantasia' da Casa de Show
+- Razão Social: 'Nome jurídico' da Casa de Show
+- Endereço: Composto por rua, número, bairro, cidade e estado
+- Status Premium: Armazena se a Casa de Show possui premium ou não
+
+***
+
+### **Classe Pagamento**
+- Id: Número de identificação do pagamento (chave primária)
+- Id meio de pagamento: Número de identificação do meio de pagamento
+- Valor: Valor a ser pago pela Casa de Show (herdado da proposta aceita)
+- Status: Armazena o estado do pagamento (confirmado, cancelado ou pendente)
+
+***
+
+### **Classe Agendamento**
+- Id: Número de identificação do agendamento (chave primária)
+- Data: Data proposta pelo artista para a realização do evento (DD/MM/AAAA)
+- Hora: Horário proposto pelo artista para a realização do evento (HH:mm)
+- Status: Armazena o estado do agendamento (aceito, recusado ou pendente)
+
+***
