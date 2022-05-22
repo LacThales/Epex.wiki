@@ -391,11 +391,11 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 ***
 
-## *Diagrama de domínio*
+# **Diagrama de domínio**
 
 ![Diagrama de Domínio](https://user-images.githubusercontent.com/72151253/169671607-c223c880-51fe-4b55-96de-0fbf28a41df8.png)
 
-## *Dicionário de dados*
+# **Dicionário de dados**
 
 ### **Classe Artista**
 - CPF: Número do Cadastro de Pessoa Física (chave primária)
