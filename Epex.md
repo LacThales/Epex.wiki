@@ -455,3 +455,29 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 - Status: Armazena o estado do agendamento (aceito, recusado ou pendente)
 
 ***
+
+# **Sequência dos casos de uso**
+
+### **Avalia artistas, Envia proposta de valor, Avalia propostas (Hugo)**
+
+![Sequência Casos de Uso - Hugo](https://user-images.githubusercontent.com/72151253/169916089-bb55dac5-ae79-42aa-87fe-fe6c8df1822a.png)
+
+***
+
+### **Solicita lista de casas de show, Solicita lista de artistas, Avalia casas de show (Thales)**
+
+![Sequência Casos de Uso - Thales](https://user-images.githubusercontent.com/72151253/169916320-4fb45bc3-2bf5-4990-a431-ce61b24ffc65.png)
+
+***
+
+### **Assina o premium e impulsiona o perfil, Realiza pagamento (Gustavo)**
+
+
+
+***
+
+### **Realiza agendamento, Avalia agendamentos (João Victor)**
+
+
+
+***
