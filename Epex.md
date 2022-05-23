@@ -146,6 +146,24 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 <img src="https://user-images.githubusercontent.com/72151253/161165531-14217117-6625-4e42-b7fd-0646a6c63738.png" height="500" width="300" />
 <img src="https://user-images.githubusercontent.com/72151253/161165532-5f15da2d-fa73-440b-a33d-e4677b22a2bf.png" height="500" width="300" />
 
+***
+
+## *Envio de proposta - Hugo*
+
+### Artista
+
+<img src="https://user-images.githubusercontent.com/72151253/169912826-b399de6f-df34-4d06-b7e8-0883592677d8.png" />
+
+***
+
+## *Avaliação de proposta - Hugo*
+
+### Casa de show
+
+<img src="https://user-images.githubusercontent.com/72151253/169912775-bee415ba-3ad9-4f2b-9ad9-92dfa9449076.png" />
+
+***
+
 # **Casos de uso**
 
 ## *Atores*
