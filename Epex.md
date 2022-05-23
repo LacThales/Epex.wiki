@@ -466,18 +466,18 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 ### **Solicita lista de casas de show, Solicita lista de artistas, Avalia casas de show (Thales)**
 
-![Sequencia Casos de Uso - Thales](https://user-images.githubusercontent.com/72151253/169916474-f2793ac4-b2eb-47cc-84cc-38e2a4792015.png)
+![Sequencia Casos de Uso - Thales](https://user-images.githubusercontent.com/72151253/169919329-a0ab7fe6-59ff-4ac5-8c89-38f3f4c20121.jpg)
 
 ***
 
 ### **Assina o premium e impulsiona o perfil, Realiza pagamento (Gustavo)**
 
-
+![Sequencia de Casos de Uso - Gustavo](https://user-images.githubusercontent.com/72151253/169919224-8dca77f3-4968-4820-9ece-78b4cc4bfb5e.png)
 
 ***
 
 ### **Realiza agendamento, Avalia agendamentos (João Victor)**
 
-![Sequencia Casos de Uso - João Victor](https://user-images.githubusercontent.com/72151253/169918791-31b86eee-b8df-4791-bb71-962b601e8160.png)
+![Sequencia de Casos de Uso - João Victor](https://user-images.githubusercontent.com/72151253/169919284-bcbd85b8-bf1e-4128-8cd9-cba778b35b2b.png)
 
 ***
