@@ -478,6 +478,6 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 ### **Realiza agendamento, Avalia agendamentos (João Victor)**
 
-
+![Sequencia Casos de Uso - João Victor](https://user-images.githubusercontent.com/72151253/169918791-31b86eee-b8df-4791-bb71-962b601e8160.png)
 
 ***
