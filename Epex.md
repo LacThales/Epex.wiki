@@ -466,7 +466,7 @@ Confira os protótipos das telas do nosso aplicativo separados pelos cores do no
 
 ### **Solicita lista de casas de show, Solicita lista de artistas, Avalia casas de show (Thales)**
 
-![Sequência Casos de Uso - Thales](https://user-images.githubusercontent.com/72151253/169916320-4fb45bc3-2bf5-4990-a431-ce61b24ffc65.png)
+![Sequencia Casos de Uso - Thales](https://user-images.githubusercontent.com/72151253/169916474-f2793ac4-b2eb-47cc-84cc-38e2a4792015.png)
 
 ***
 
